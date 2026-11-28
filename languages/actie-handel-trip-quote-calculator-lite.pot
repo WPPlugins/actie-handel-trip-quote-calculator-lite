@@ -1,0 +1,1082 @@
+# Copyright (C) Bus Direct
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Actie-Handel Trip Quote Calculator Lite 1.5.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/actie-handel-trip-quote-calculator-lite\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: actie-handel-trip-quote-calculator-lite\n"
+
+#: admin/views/settings.php:66
+msgid "\"Touringcar Manager\""
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:24
+msgid "(optional)"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:88
+msgid "(round trip)"
+msgstr ""
+
+#: admin/views/settings.php:21
+msgid "(see \"Vehicles\" and \"Calculation\") — even if you choose \"Mile\" below for display."
+msgstr ""
+
+#: admin/views/design.php:26
+msgid "Accent color"
+msgstr ""
+
+#: admin/views/settings.php:63
+msgid "Access to the admin screen"
+msgstr ""
+
+#: admin/views/vehicles.php:21 admin/views/requests.php:61
+msgid "Actions"
+msgstr ""
+
+#: admin/views/vehicles.php:21 admin/views/vehicles.php:218 admin/views/vehicles.php:251
+msgid "Active"
+msgstr ""
+
+#: admin/views/vehicles.php:189
+msgid "Add / edit vehicle"
+msgstr ""
+
+#: admin/views/requests.php:22
+msgid "All"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:41
+msgid "Available vehicles"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:26
+msgid "Back"
+msgstr ""
+
+#: admin/views/design.php:23
+msgid "Background color"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:42
+msgid "Based on your number of passengers, we recommend the following option(s)."
+msgstr ""
+
+#: admin/views/design.php:25
+msgid "Button color"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:73
+msgid "Calculate price"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:74
+msgid "Calculating…"
+msgstr ""
+
+#: admin/class-tcclite-admin.php:65 admin/class-tcclite-admin.php:65 admin/views/calculation.php:8
+msgid "Calculation"
+msgstr ""
+
+#: includes/class-tcclite-request.php:23
+msgid "Cancelled"
+msgstr ""
+
+#: admin/views/vehicles.php:20 admin/views/vehicles.php:199 admin/views/vehicles.php:232
+msgid "Capacity"
+msgstr ""
+
+#: admin/views/vehicles.php:78
+msgid "Check"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:46
+msgid "Choose your vehicle to continue."
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:95
+msgid "Company name"
+msgstr ""
+
+#: admin/views/design.php:20
+msgid "Company name (optional)"
+msgstr ""
+
+#: includes/class-tcclite-request.php:21
+msgid "Confirmed"
+msgstr ""
+
+#: admin/views/settings.php:25
+msgid "Currency symbol"
+msgstr ""
+
+#: admin/views/dashboard.php:26 admin/views/requests.php:53
+msgid "Customer"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:110
+msgid "Customer details"
+msgstr ""
+
+#: admin/views/vehicles.php:113
+msgid "Customer route (as shown to the customer):"
+msgstr ""
+
+#: admin/class-tcclite-admin.php:62 admin/class-tcclite-admin.php:62
+msgid "Dashboard"
+msgstr ""
+
+#: admin/views/vehicles.php:57
+msgid "Database column home_base_address:"
+msgstr ""
+
+#: admin/views/requests.php:54
+msgid "Date / time"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:62
+msgid "Date and time"
+msgstr ""
+
+#: admin/views/calculation.php:22
+msgid "Default hourly rate (%s)"
+msgstr ""
+
+#: admin/views/calculation.php:21
+msgid "Default price per km (%s)"
+msgstr ""
+
+#: admin/views/calculation.php:15
+msgid "Default rates"
+msgstr ""
+
+#: admin/views/calculation.php:23
+msgid "Default start-up cost (%s)"
+msgstr ""
+
+#: admin/views/calculation.php:24
+msgid "Default waiting rate per hour (%s)"
+msgstr ""
+
+#: admin/views/vehicles.php:41 admin/views/requests.php:126
+msgid "Delete"
+msgstr ""
+
+#: admin/views/vehicles.php:37
+msgid "Delete this vehicle?"
+msgstr ""
+
+#: admin/views/vehicles.php:14
+msgid "Deleted."
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:85
+msgid "Departure"
+msgstr ""
+
+#: includes/class-tcclite-calculator.php:59
+msgid "Departure location and destination are required."
+msgstr ""
+
+#: includes/class-tcclite-google-maps.php:27
+msgid "Departure or destination location is missing."
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:64
+msgid "Departure time"
+msgstr ""
+
+#: admin/class-tcclite-admin.php:68 admin/class-tcclite-admin.php:68 admin/views/design.php:8
+msgid "Design"
+msgstr ""
+
+#: admin/views/vehicles.php:71 includes/class-tcclite-i18n.php:52 includes/class-tcclite-i18n.php:83
+msgid "Destination"
+msgstr ""
+
+#: admin/views/vehicles.php:174
+msgid "Destination → home base"
+msgstr ""
+
+#: admin/views/vehicles.php:171
+msgid "Destination → pickup"
+msgstr ""
+
+#: admin/views/settings.php:19
+msgid "Display: currency & distance unit"
+msgstr ""
+
+#: admin/views/settings.php:29
+msgid "Distance unit"
+msgstr ""
+
+#: admin/views/calculation.php:41
+msgid "Don't charge start-up cost again for the return leg"
+msgstr ""
+
+#: admin/views/vehicles.php:35
+msgid "Edit"
+msgstr ""
+
+#: admin/class-tcclite-admin.php:67 admin/class-tcclite-admin.php:67 admin/views/email.php:8
+msgid "Email"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:96
+msgid "Email address"
+msgstr ""
+
+#: admin/views/settings.php:45
+msgid "Enable hidden anti-spam field"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:67
+msgid "Enter a valid date and time."
+msgstr ""
+
+#: admin/views/email.php:17
+msgid "Enter a valid email address to send a test message."
+msgstr ""
+
+#: includes/class-tcclite-rest-api.php:209
+msgid "Enter a valid email address."
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:37
+msgid "Enter a valid number of passengers."
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:54
+msgid "Enter a valid pickup location and destination."
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:87
+msgid "Estimated distance"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:86
+msgid "Estimated duration"
+msgstr ""
+
+#: admin/views/upgrade.php:45
+msgid "Export / download requests (CSV)"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:89
+msgid "Extra waiting time"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:71
+msgid "Extra waiting time (in hours, e.g. at pickup)"
+msgstr ""
+
+#: admin/views/upgrade.php:18
+msgid "Feature"
+msgstr ""
+
+#: admin/views/upgrade.php:60
+msgid "Find pricing and details about the Pro version in our shop."
+msgstr ""
+
+#: admin/views/vehicles.php:212 admin/views/vehicles.php:245
+msgid "Fixed amount"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:72
+msgid "For a round trip, the waiting time between the departure time and your preferred return time is already included automatically. Only enter extra waiting time here, for example if the vehicle has to wait longer at pickup."
+msgstr ""
+
+#: admin/class-tcclite-admin.php:66 admin/class-tcclite-admin.php:66 admin/views/maps.php:8
+msgid "Google Maps"
+msgstr ""
+
+#: includes/class-tcclite-google-maps.php:51
+msgid "Google Maps API returned an error code: %s"
+msgstr ""
+
+#: admin/views/upgrade.php:50
+msgid "Google Maps route view for customers"
+msgstr ""
+
+#: admin/views/vehicles.php:21 admin/views/vehicles.php:121
+msgid "Home base"
+msgstr ""
+
+#: admin/views/vehicles.php:197 admin/views/vehicles.php:230
+msgid "Home base (optional)"
+msgstr ""
+
+#: admin/views/vehicles.php:50
+msgid "Home base check"
+msgstr ""
+
+#: admin/views/vehicles.php:168
+msgid "Home base → pickup"
+msgstr ""
+
+#: admin/views/settings.php:44
+msgid "Honeypot"
+msgstr ""
+
+#: admin/views/vehicles.php:20
+msgid "Hourly price"
+msgstr ""
+
+#: admin/views/vehicles.php:201 admin/views/vehicles.php:234
+msgid "Hourly price (%s)"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:35
+msgid "How many people are travelling?"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:99
+msgid "I agree to the"
+msgstr ""
+
+#: admin/views/email.php:31
+msgid "If WooCommerce is active, send emails via the WooCommerce mailer (otherwise falls back automatically to wp_mail())"
+msgstr ""
+
+#: includes/class-tcclite-request.php:19
+msgid "In progress"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:114
+msgid "Indicative price"
+msgstr ""
+
+#: admin/class-tcclite-admin.php:110 admin/class-tcclite-admin.php:361
+msgid "Insufficient permissions."
+msgstr ""
+
+#: admin/views/upgrade.php:59
+msgid "Interested?"
+msgstr ""
+
+#: admin/views/settings.php:32
+msgid "Kilometer"
+msgstr ""
+
+#: admin/views/requests.php:57
+msgid "Km / duration"
+msgstr ""
+
+#: admin/views/vehicles.php:20
+msgid "Km price"
+msgstr ""
+
+#: admin/views/vehicles.php:200 admin/views/vehicles.php:233
+msgid "Km price (%s)"
+msgstr ""
+
+#: admin/views/vehicles.php:197 admin/views/vehicles.php:230
+msgid "Leave empty"
+msgstr ""
+
+#: admin/views/dashboard.php:50
+msgid "Like this plugin?"
+msgstr ""
+
+#: admin/views/upgrade.php:19
+msgid "Lite (this plugin)"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:43
+msgid "Loading available vehicles…"
+msgstr ""
+
+#: admin/views/vehicles.php:58
+msgid "MISSING — deactivate and re-activate the plugin"
+msgstr ""
+
+#: admin/views/settings.php:33
+msgid "Mile"
+msgstr ""
+
+#: admin/views/upgrade.php:61
+msgid "More about Pro"
+msgstr ""
+
+#: admin/views/vehicles.php:20 admin/views/vehicles.php:196 admin/views/vehicles.php:229
+msgid "Name"
+msgstr ""
+
+#: includes/class-tcclite-request.php:18
+msgid "New"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:109
+msgid "New quote request"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:108
+msgid "New trip request – {date}"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:25
+msgid "Next"
+msgstr ""
+
+#: admin/views/vehicles.php:33
+msgid "No"
+msgstr ""
+
+#: includes/class-tcclite-google-maps.php:24
+msgid "No Google Maps server key configured."
+msgstr ""
+
+#: admin/views/requests.php:66
+msgid "No requests found."
+msgstr ""
+
+#: admin/views/dashboard.php:21
+msgid "No requests received yet."
+msgstr ""
+
+#: admin/views/calculation.php:32
+msgid "No rounding"
+msgstr ""
+
+#: includes/class-tcclite-google-maps.php:58
+msgid "No route found (status: %s)."
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:45
+msgid "No suitable vehicle found for this number of passengers."
+msgstr ""
+
+#: includes/class-tcclite-calculator.php:148
+msgid "No valid vehicles selected."
+msgstr ""
+
+#: admin/views/email.php:26
+msgid "Notification email address (operator)"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:34 includes/class-tcclite-i18n.php:79
+msgid "Number of passengers"
+msgstr ""
+
+#: admin/views/vehicles.php:74 includes/class-tcclite-i18n.php:58
+msgid "One way"
+msgstr ""
+
+#: admin/views/vehicles.php:198 admin/views/vehicles.php:231
+msgid "Optional. Shown in small type under the vehicle name in the calculator."
+msgstr ""
+
+#: admin/views/vehicles.php:122
+msgid "Outbound"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:77
+msgid "Overview"
+msgstr ""
+
+#: admin/views/requests.php:120
+msgid "PDF"
+msgstr ""
+
+#: admin/views/vehicles.php:211 admin/views/vehicles.php:244
+msgid "Percentage"
+msgstr ""
+
+#: admin/views/requests.php:122
+msgid "Permanently delete this request?"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:97
+msgid "Phone number"
+msgstr ""
+
+#: admin/views/vehicles.php:70
+msgid "Pickup"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:50 includes/class-tcclite-i18n.php:81
+msgid "Pickup location"
+msgstr ""
+
+#: admin/views/vehicles.php:166 admin/views/vehicles.php:169
+msgid "Pickup → destination"
+msgstr ""
+
+#: admin/views/vehicles.php:172
+msgid "Pickup → home base"
+msgstr ""
+
+#: admin/views/dashboard.php:14
+msgid "Place the calculator on a page with the shortcode:"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:66
+msgid "Preferred return time"
+msgstr ""
+
+#: admin/views/dashboard.php:28 admin/views/vehicles.php:124 admin/views/requests.php:59
+msgid "Price"
+msgstr ""
+
+#: admin/views/design.php:21
+msgid "Primary color"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:122
+msgid "Print / Save as PDF"
+msgstr ""
+
+#: admin/views/settings.php:49
+msgid "Privacy policy URL"
+msgstr ""
+
+#: admin/views/upgrade.php:20
+msgid "Pro"
+msgstr ""
+
+#: admin/views/maps.php:31
+msgid "Public browser key"
+msgstr ""
+
+#: admin/views/maps.php:19
+msgid "Public key"
+msgstr ""
+
+#: admin/views/request-pdf.php:15 admin/views/request-pdf.php:27
+msgid "Quote Request #%s"
+msgstr ""
+
+#: admin/views/upgrade.php:30
+msgid "Quote requests by email"
+msgstr ""
+
+#: includes/class-tcclite-request.php:20
+msgid "Quote sent"
+msgstr ""
+
+#: admin/views/upgrade.php:40
+msgid "REST API key for external integrations"
+msgstr ""
+
+#: admin/views/dashboard.php:19
+msgid "Recent requests"
+msgstr ""
+
+#: includes/class-tcclite-request.php:22
+msgid "Rejected"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:98 includes/class-tcclite-i18n.php:115
+msgid "Remarks"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:91
+msgid "Request a quote"
+msgstr ""
+
+#: includes/class-tcclite-rest-api.php:247
+msgid "Request could not be saved."
+msgstr ""
+
+#: admin/views/requests.php:18
+msgid "Request deleted."
+msgstr ""
+
+#: admin/class-tcclite-admin.php:116
+msgid "Request not found."
+msgstr ""
+
+#: admin/views/dashboard.php:30 includes/class-tcclite-i18n.php:121
+msgid "Requested on"
+msgstr ""
+
+#: admin/class-tcclite-admin.php:63 admin/class-tcclite-admin.php:63 admin/views/requests.php:12
+msgid "Requests"
+msgstr ""
+
+#: admin/views/vehicles.php:75 admin/views/vehicles.php:123 includes/class-tcclite-i18n.php:59
+msgid "Return"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:65
+msgid "Return date"
+msgstr ""
+
+#: admin/views/vehicles.php:208 admin/views/vehicles.php:241
+msgid "Return discount type"
+msgstr ""
+
+#: admin/views/vehicles.php:216 admin/views/vehicles.php:249
+msgid "Return discount value"
+msgstr ""
+
+#: admin/views/requests.php:55
+msgid "Return time"
+msgstr ""
+
+#: admin/views/calculation.php:27
+msgid "Return trip: hourly rate (%s)"
+msgstr ""
+
+#: admin/views/calculation.php:26
+msgid "Return trip: price per km (%s)"
+msgstr ""
+
+#: admin/views/calculation.php:25
+msgid "Return trip: start-up cost (%s)"
+msgstr ""
+
+#: admin/views/vehicles.php:206 admin/views/vehicles.php:239
+msgid "Return: hourly price (%s)"
+msgstr ""
+
+#: admin/views/vehicles.php:205 admin/views/vehicles.php:238
+msgid "Return: km price (%s)"
+msgstr ""
+
+#: admin/views/vehicles.php:204 admin/views/vehicles.php:237
+msgid "Return: startup cost (%s)"
+msgstr ""
+
+#: admin/views/calculation.php:33
+msgid "Round up to 15 minutes"
+msgstr ""
+
+#: admin/views/calculation.php:34
+msgid "Round up to 30 minutes"
+msgstr ""
+
+#: admin/views/calculation.php:35
+msgid "Round up to the full hour"
+msgstr ""
+
+#: admin/views/requests.php:56 includes/class-tcclite-i18n.php:49 includes/class-tcclite-i18n.php:112
+msgid "Route"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:117
+msgid "Route distance"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:118
+msgid "Route duration"
+msgstr ""
+
+#: admin/views/settings.php:51 admin/views/maps.php:41 admin/views/design.php:28
+msgid "Save"
+msgstr ""
+
+#: admin/views/settings.php:11 admin/views/calculation.php:11 admin/views/maps.php:11
+msgid "Saved."
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:53
+msgid "Search for an address…"
+msgstr ""
+
+#: admin/views/design.php:22
+msgid "Secondary color"
+msgstr ""
+
+#: includes/class-tcclite-calculator.php:62
+msgid "Select at least one vehicle."
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:101
+msgid "Send request"
+msgstr ""
+
+#: admin/views/email.php:39
+msgid "Send test message"
+msgstr ""
+
+#: admin/views/email.php:44
+msgid "Send to"
+msgstr ""
+
+#: admin/views/email.php:28
+msgid "Sender address"
+msgstr ""
+
+#: admin/views/email.php:27
+msgid "Sender name"
+msgstr ""
+
+#: admin/views/maps.php:20 admin/views/maps.php:35
+msgid "Server key"
+msgstr ""
+
+#: admin/class-tcclite-admin.php:69 admin/class-tcclite-admin.php:69 admin/views/settings.php:8
+msgid "Settings"
+msgstr ""
+
+#: admin/views/settings.php:56
+msgid "Shortcode"
+msgstr ""
+
+#: admin/views/vehicles.php:198 admin/views/vehicles.php:231
+msgid "Small print label"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:27
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: admin/views/vehicles.php:217 admin/views/vehicles.php:250
+msgid "Sort order"
+msgstr ""
+
+#: includes/class-tcclite-rest-api.php:199
+msgid "Spam check failed."
+msgstr ""
+
+#: admin/views/settings.php:41
+msgid "Spam protection & privacy"
+msgstr ""
+
+#: admin/views/vehicles.php:21
+msgid "Startup cost"
+msgstr ""
+
+#: admin/views/vehicles.php:202 admin/views/vehicles.php:235
+msgid "Startup cost (%s)"
+msgstr ""
+
+#: admin/views/dashboard.php:29 admin/views/requests.php:60
+msgid "Status"
+msgstr ""
+
+#: admin/views/requests.php:15
+msgid "Status updated."
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:51 includes/class-tcclite-i18n.php:82
+msgid "Stop"
+msgstr ""
+
+#: admin/views/maps.php:23
+msgid "TCCLITE_GOOGLE_MAPS_SERVER_KEY"
+msgstr ""
+
+#: admin/views/email.php:14
+msgid "Test message sent."
+msgstr ""
+
+#: includes/class-tcclite-email.php:26
+msgid "Test message — Actie-Handel Trip Quote Calculator Lite"
+msgstr ""
+
+#: admin/views/vehicles.php:51
+msgid "Test what the plugin calculates per vehicle, so you can compare it with Google Maps. Enter an example trip; the legs driven are listed per vehicle with a Google Maps link for each."
+msgstr ""
+
+#: admin/views/design.php:24
+msgid "Text color"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:104
+msgid "Thank you for your request!"
+msgstr ""
+
+#: admin/views/design.php:15
+msgid "The plugin is fully white-label: the company name is optional and nowhere refers to the developer of this plugin."
+msgstr ""
+
+#: admin/views/maps.php:23
+msgid "The server key is currently set via the"
+msgstr ""
+
+#: admin/views/vehicles.php:197 admin/views/vehicles.php:230
+msgid "The vehicle's depot. Travel from the home base to the customer and back is charged."
+msgstr ""
+
+#: admin/views/calculation.php:16
+msgid "These values are used as the starting point; each vehicle also has its own, overridable rates and its own optional home base (see \"Vehicles\")."
+msgstr ""
+
+#: includes/class-tcclite-email.php:27
+msgid "This is a test message from the Actie-Handel Trip Quote Calculator Lite plugin. If you receive this message, your email configuration is working correctly."
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:78
+msgid "This is an indicative price. No rights can be derived from this calculation."
+msgstr ""
+
+#: admin/views/settings.php:21
+msgid "This only controls how amounts and distances are"
+msgstr ""
+
+#: admin/views/maps.php:16
+msgid "This plugin uses"
+msgstr ""
+
+#: admin/views/settings.php:65
+msgid "This plugin uses WordPress' standard user management. By default, Administrators have full access. To give someone access without full administrator rights, assign the"
+msgstr ""
+
+#: includes/class-tcclite-rest-api.php:68
+msgid "Too many requests, please try again later."
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:116 includes/class-tcclite-i18n.php:123
+msgid "Total distance (incl. home base)"
+msgstr ""
+
+#: admin/class-tcclite-admin.php:53 admin/class-tcclite-admin.php:54
+msgid "Touringcar"
+msgstr ""
+
+#: actie-handel-trip-quote-calculator-lite.php:87 admin/views/dashboard.php:8
+msgid "Actie-Handel Trip Quote Calculator Lite"
+msgstr ""
+
+#: admin/views/upgrade.php:12
+msgid "Actie-Handel Trip Quote Calculator Lite covers the core trip calculator: vehicles, pricing, route distance/duration, and quote requests by email."
+msgstr ""
+
+#: admin/views/upgrade.php:12
+msgid "Touringcar Calculator Pro"
+msgstr ""
+
+#: admin/views/dashboard.php:51
+msgid "Touringcar Calculator Pro adds translation support, API/integration access, downloadable requests and a Google Maps route view. See"
+msgstr ""
+
+#: includes/class-tcclite-roles.php:27
+msgid "Touringcar Manager"
+msgstr ""
+
+#: admin/views/upgrade.php:35
+msgid "Translate/override every customer-facing and admin text"
+msgstr ""
+
+#: admin/views/calculation.php:29
+msgid "Travel time rounding"
+msgstr ""
+
+#: admin/views/upgrade.php:25
+msgid "Trip calculator (vehicles, pricing, distance & duration)"
+msgstr ""
+
+#: admin/views/dashboard.php:27 includes/class-tcclite-i18n.php:63
+msgid "Trip date"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:111
+msgid "Trip details"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:57 includes/class-tcclite-i18n.php:84
+msgid "Trip type"
+msgstr ""
+
+#: admin/views/vehicles.php:72
+msgid "Type"
+msgstr ""
+
+#: includes/class-tcclite-rest-api.php:76
+msgid "Unauthorized."
+msgstr ""
+
+#: admin/class-tcclite-admin.php:70 admin/class-tcclite-admin.php:70 admin/views/upgrade.php:8
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: admin/views/email.php:30
+msgid "Use WooCommerce mailer"
+msgstr ""
+
+#: admin/views/dashboard.php:12
+msgid "Use the menu on the left to manage vehicles, calculation settings, Google Maps, email and design."
+msgstr ""
+
+#: admin/views/vehicles.php:120 includes/class-tcclite-i18n.php:40 includes/class-tcclite-i18n.php:113
+msgid "Vehicle"
+msgstr ""
+
+#: admin/views/vehicles.php:195 admin/views/vehicles.php:228
+msgid "Vehicle ID (empty = new)"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:23
+msgid "Vehicle trip calculator"
+msgstr ""
+
+#: admin/views/requests.php:58 includes/class-tcclite-i18n.php:80
+msgid "Vehicle(s)"
+msgstr ""
+
+#: admin/class-tcclite-admin.php:64 admin/class-tcclite-admin.php:64 admin/views/vehicles.php:8
+msgid "Vehicles"
+msgstr ""
+
+#: admin/views/vehicles.php:125
+msgid "Verify"
+msgstr ""
+
+#: admin/views/dashboard.php:45
+msgid "View all requests →"
+msgstr ""
+
+#: admin/views/vehicles.php:203 admin/views/vehicles.php:236
+msgid "Waiting rate per hour (%s)"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:70
+msgid "Waiting time"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:90
+msgid "Waiting time (return)"
+msgstr ""
+
+#: admin/views/calculation.php:40
+msgid "Waive start-up cost on return trip"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:105
+msgid "We will get back to you as soon as possible."
+msgstr ""
+
+#: templates/calculator-wizard.php:136
+msgid "Website"
+msgstr ""
+
+#: admin/views/dashboard.php:11
+msgid "Welcome"
+msgstr ""
+
+#: actie-handel-trip-quote-calculator-lite.php:88
+msgid "When a visitor submits a quote request, the plugin stores the name, company, email address, phone number, trip details and remarks in the site database so the site owner can reply. Addresses typed into the calculator are sent to Google (Maps JavaScript/Places API in the browser and Directions API from the server) to suggest addresses and calculate the route. If reCAPTCHA is enabled, Google reCAPTCHA also receives the visitor's IP address and browser data to detect spam."
+msgstr ""
+
+#: admin/views/vehicles.php:33
+msgid "Yes"
+msgstr ""
+
+#: includes/class-tcclite-rest-api.php:204
+msgid "You must agree to the privacy policy."
+msgstr ""
+
+#: admin/views/upgrade.php:12
+msgid "adds the features below for businesses that need more control or want to integrate the calculator elsewhere."
+msgstr ""
+
+#: admin/views/maps.php:23
+msgid "constant in wp-config.php and overrides the field below."
+msgstr ""
+
+#: admin/views/vehicles.php:157
+msgid "destination → home base"
+msgstr ""
+
+#: admin/views/vehicles.php:155
+msgid "destination → pickup → home base"
+msgstr ""
+
+#: admin/views/settings.php:21
+msgid "displayed"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:36
+msgid "e.g. 4"
+msgstr ""
+
+#: admin/views/vehicles.php:197 admin/views/vehicles.php:230
+msgid "e.g. Main Street 1, Zaltbommel"
+msgstr ""
+
+#: admin/views/vehicles.php:198 admin/views/vehicles.php:231
+msgid "e.g. from price p.p. / specially recommended"
+msgstr ""
+
+#: admin/views/dashboard.php:51
+msgid "for details."
+msgstr ""
+
+#: admin/views/vehicles.php:146
+msgid "home base → pickup → destination"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:28
+msgid "hour"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:30
+msgid "km"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:44
+msgid "max. {count} pax"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:31
+msgid "mi"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:29
+msgid "min"
+msgstr ""
+
+#: admin/views/vehicles.php:138
+msgid "none"
+msgstr ""
+
+#: admin/views/vehicles.php:32
+msgid "none (own route only)"
+msgstr ""
+
+#: admin/views/settings.php:21
+msgid "per kilometer"
+msgstr ""
+
+#: admin/views/vehicles.php:58
+msgid "present"
+msgstr ""
+
+#: includes/class-tcclite-i18n.php:100
+msgid "privacy policy"
+msgstr ""
+
+#: admin/views/settings.php:48
+msgid "reCAPTCHA secret key"
+msgstr ""
+
+#: admin/views/settings.php:47
+msgid "reCAPTCHA site key"
+msgstr ""
+
+#: admin/views/settings.php:66
+msgid "role via Users → Edit User."
+msgstr ""
+
+#: admin/views/vehicles.php:197 admin/views/vehicles.php:230
+msgid "to charge only the customer's own route (e.g. for taxis). Never shown to customers."
+msgstr ""
+
+#: admin/views/settings.php:21
+msgid "to the customer and operator (frontend, backend overview, email and PDF). Internal rates are always stored and calculated as a price"
+msgstr ""
+
+#: admin/views/maps.php:16
+msgid "two separate Google Maps API keys"
+msgstr ""
+
+#: admin/views/vehicles.php:36 admin/views/requests.php:121
+msgid " | "
+msgstr ""
+
+#: admin/views/settings.php:58
+msgid "— the full calculator/wizard"
+msgstr ""
+
+#: admin/views/maps.php:19
+msgid "— used in the browser (address autocomplete). Secure this in the Google Cloud Console with an HTTP referrer restriction on your own domain(s)."
+msgstr ""
+
+#: admin/views/maps.php:20
+msgid "— used server-side only for the actual route calculation (Directions API) and NEVER sent to the browser. Secure this with an IP restriction on your server address."
+msgstr ""

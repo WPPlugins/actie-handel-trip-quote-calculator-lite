@@ -1,0 +1,123 @@
+.tcclite-card {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 20px 24px;
+	margin: 20px 0;
+	max-width: 900px;
+}
+
+.tcclite-card h2 {
+	margin-top: 0;
+}
+
+.tcclite-card table.form-table th {
+	width: 260px;
+}
+
+.tcclite-danger-link {
+	color: #b32d2e;
+}
+
+.tcclite-danger-link:hover {
+	color: #8a2222;
+}
+
+.tcclite-code-block {
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 12px 16px;
+	font-family: Consolas, Monaco, monospace;
+	font-size: 13px;
+	overflow-x: auto;
+	white-space: pre;
+}
+
+.tcclite-status-badge {
+	display: inline-block;
+	padding: 2px 10px;
+	border-radius: 12px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.tcclite-status-new { background: #e7f2fd; color: #0b3d62; }
+.tcclite-status-in_progress { background: #fff4d9; color: #8a6300; }
+.tcclite-status-quoted { background: #e7f8ee; color: #0e6b3a; }
+.tcclite-status-confirmed { background: #d6f5e3; color: #0a4a28; }
+.tcclite-status-rejected { background: #fde7e7; color: #8a2222; }
+.tcclite-status-cancelled { background: #ececec; color: #555; }
+
+.tcclite-license-ok { color: #0e6b3a; font-weight: 600; }
+.tcclite-license-bad { color: #b32d2e; font-weight: 600; }
+
+.tcclite-translations-category {
+	margin-top: 32px;
+}
+
+.tcclite-translations-category h2 {
+	border-bottom: 1px solid #dcdcde;
+	padding-bottom: 8px;
+}
+
+.tcclite-translations-category table {
+	width: 100%;
+}
+
+.tcclite-translations-category td.tcclite-key-cell {
+	width: 320px;
+	color: #646970;
+	font-family: Consolas, Monaco, monospace;
+	font-size: 12px;
+}
+
+.tcclite-translations-category input[type="text"] {
+	width: 100%;
+	max-width: 600px;
+}
+
+.tcclite-customized-badge {
+	display: inline-block;
+	margin-left: 6px;
+	font-size: 11px;
+	padding: 1px 6px;
+	border-radius: 10px;
+	background: #fff4d9;
+	color: #8a6300;
+}
+
+.tcclite-pdf-page {
+	max-width: 800px;
+	margin: 40px auto;
+	font-family: Arial, sans-serif;
+	color: #1c1c1c;
+}
+
+.tcclite-pdf-page h1 {
+	font-size: 22px;
+}
+
+.tcclite-pdf-page table {
+	width: 100%;
+	border-collapse: collapse;
+	margin-bottom: 20px;
+}
+
+.tcclite-pdf-page table th,
+.tcclite-pdf-page table td {
+	text-align: left;
+	padding: 6px 4px;
+	border-bottom: 1px solid #e0e0e0;
+	vertical-align: top;
+}
+
+.tcclite-pdf-print-button {
+	margin-bottom: 20px;
+}
+
+@media print {
+	.tcclite-pdf-print-button {
+		display: none;
+	}
+}
