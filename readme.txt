@@ -1,6 +1,6 @@
 === Actie-Handel Trip Quote Calculator Lite ===
 Contributors: sponsrob1960
-Donate link: https://shop.bus-direct.nl/
+Donate link: https://verkoopcentrum.nl
 Tags: calculator, taxi, quote, google maps
 Requires at least: 6.0
 Tested up to: 7.1
@@ -27,8 +27,15 @@ Actie-Handel Trip Quote Calculator Lite lets visitors of your website calculate 
 * Colours, currency and kilometre/mile settings.
 * Optional anti-spam: hidden honeypot field and Google reCAPTCHA v3.
 * All texts are translatable through the standard WordPress translation system.
+* live test version on https://verkoopcentrum.nl
+* Smart and clean design, publish it on your website is easy, and it can be integrated into any mobile and responsive design.
 
 A Pro version with extra features is available separately.
+* Translate/override every customer-facing and admin text
+* REST API key for external integrations
+* Export / download requests (CSV)
+* Google Maps route view for customers
+* Support desk, 1 Year Priority Support https://verkoopcentrum.nl
 
 == External services ==
 
@@ -65,15 +72,37 @@ Quote requests (name, company, email, phone, trip details, remarks and the calcu
 
 = Do I need a Google Maps API key? =
 
-Yes. The route calculation uses the Google Maps Directions API and the address suggestions use the Places library. Create keys in the Google Cloud Console; Google may charge for usage above its free quota.
+Yes. The route calculation uses the Google Maps Directions API and the address suggestions use the Places library. Create keys in the Google Cloud Console; Google may charge only for usage above its free quota.
+Upon request, we can provide a "Google Maps" test API key for a limited period and a limited number of API requests. https://verkoopcentrum.nl
 
 = How do I switch off home base costs? =
 
 Leave the "Home base" field of the vehicle empty. Only the customer's own route is then charged.
+The home base can be set for each vehicle.
 
-= Can I change the texts? =
+= Can I change the texts and translate? =
 
 Yes, through translation files (for example with the Loco Translate plugin) using the text domain `actie-handel-trip-quote-calculator-lite`.
+Yes, in the pro version there is in app translation tool to Translate/override every customer-facing and admin text
+
+= Can I set up different types of vehicles? =
+
+Yes, you can create an unlimited number of vehicles such as taxis, buses, airport transport, etc.
+
+= Can I set up different working areas? =
+Yes, The home base can be set for each vehicle.
+Geographic area restriction (searching/displaying/navigating): You can specify an area within the code or Google map API parameters—for example, by using coordinates, a radius, a bounding box (such as `locationRestriction` in the Places API), or defined boundaries/regions on the map.
+
+= Is it easy to set up? =
+Yes, The strong point of this plugin is that the setup process is very clear and simple. Furthermore, publishing it on your website is easy, and it can be integrated into any design.
+
+= Is it suitable for responsive and mobile websites? =
+Yes, The layout from the booking tool is smart and clean, publishing it on your website is easy, and it can be integrated into any mobile and responsive design.
+
+= How is the trip fare calculated, and can this be configured for each vehicle? =
+Yees, The calculator can be configured based on various criteria, such as price per km, price per minute, call-out charges, waiting time, discounts for return trips, costs from the home base, etc.
+
+
 
 == Screenshots ==
 

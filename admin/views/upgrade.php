@@ -2,7 +2,7 @@
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
-$tcclite_pro_url = 'https://shop.bus-direct.nl/';
+$tcclite_pro_url = 'https://verkoopcentrum.nl/';
 ?>
 <div class="wrap">
 	<h1><?php esc_html_e( 'Upgrade to Pro', 'actie-handel-trip-quote-calculator-lite' ); ?></h1>
